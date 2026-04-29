@@ -3,7 +3,7 @@
 ###
 
 # 💫 About Me:
-🔭 I currently work at Qualitas IT<br>🦾 I'm looking to collaborate on anything; I love learning.<br>🌱 I'm currently learning Machine Learning.<br>⚡ Fun fact: I love anime and manga.
+🔭 I currently work at Qualitas TI<br>🦾 I'm looking to collaborate on anything; I love learning.<br>🌱 I'm currently learning Machine Learning.<br>⚡ Fun fact: I love anime and manga.
 
 ## 🌐 Socials:
 <div align="center">
@@ -38,26 +38,13 @@
   <img src="https://www.svgrepo.com/show/303630/nvidia-logo.svg" height="70" alt="vscode logo"  />
 </div>
 
-
-
-
 # 📊 GitHub Stats:
 <div align="center">
 
 ![](https://github-readme-stats.shion.dev/api?username=ErwinRomeo&theme=onedark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://streak-stats.demolab.com/?user=ErwinRomeo&theme=onedark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=ErwinRomeo&theme=onedark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
-
 </div>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErwinRomeo/ErwinRomeo/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ErwinRomeo/ErwinRomeo/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/ErwinRomeo/ErwinRomeo/output/pacman-contribution-graph.svg">
-</picture>
-
-
-
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
